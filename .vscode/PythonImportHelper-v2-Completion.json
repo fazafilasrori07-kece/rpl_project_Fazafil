@@ -1,0 +1,358 @@
+[
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "HttpResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "MahasiswaConfig",
+        "kind": 6,
+        "importPath": "mahasiswa.apps",
+        "description": "mahasiswa.apps",
+        "peekOfCode": "class MahasiswaConfig(AppConfig):\n    name = 'mahasiswa'",
+        "detail": "mahasiswa.apps",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "mahasiswa.urls",
+        "description": "mahasiswa.urls",
+        "peekOfCode": "urlpatterns = [\npath('', views.index, name='index'),\n]",
+        "detail": "mahasiswa.urls",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "mahasiswa.views",
+        "description": "mahasiswa.views",
+        "peekOfCode": "def index(request):\n    return HttpResponse(\"Hello, ini modul praktikum RPL Django!\")\nfrom django.shortcuts import render\ndef index(request):\n    # Baris di bawah ini harus menjorok ke dalam (4 spasi/1 tab)\n    context = {\n        'judul': 'Halo Mahasiswa',\n        'deskripsi': 'Contoh halaman index menggunakan Django templates dan static files.'\n    }\n    return render(request, 'mahasiswa/index.html', context)",
+        "detail": "mahasiswa.views",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "mahasiswa.views",
+        "description": "mahasiswa.views",
+        "peekOfCode": "def index(request):\n    # Baris di bawah ini harus menjorok ke dalam (4 spasi/1 tab)\n    context = {\n        'judul': 'Halo Mahasiswa',\n        'deskripsi': 'Contoh halaman index menggunakan Django templates dan static files.'\n    }\n    return render(request, 'mahasiswa/index.html', context)",
+        "detail": "mahasiswa.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.asgi",
+        "description": "rpl_project_Fazafil.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "rpl_project_Fazafil.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\nBASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-+v#(g250ttsyf97)ocx^9rsepmlzkz*rcx7b171n-iyftzi!-7'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-+v#(g250ttsyf97)ocx^9rsepmlzkz*rcx7b171n-iyftzi!-7'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-+v#(g250ttsyf97)ocx^9rsepmlzkz*rcx7b171n-iyftzi!-7'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'mahasiswa',",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'mahasiswa',\n]\nMIDDLEWARE = [",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'rpl_project_Fazafil.urls'",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "ROOT_URLCONF = 'rpl_project_Fazafil.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [os.path.join(BASE_DIR, 'templates')],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [os.path.join(BASE_DIR, 'templates')],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',\n                'django.contrib.messages.context_processors.messages',",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'rpl_project_Fazafil.wsgi.application'\n# Database\n# https://docs.djangoproject.com/en/6.0/ref/settings/#databases\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation\n# https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators\nAUTH_PASSWORD_VALIDATORS = [\n    {",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = '/static/'\nSTATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = '/static/'\nSTATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = '/static/'\nSTATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = '/static/'\nSTATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "STATIC_URL = '/static/'\nSTATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATICFILES_DIRS",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.settings",
+        "description": "rpl_project_Fazafil.settings",
+        "peekOfCode": "STATICFILES_DIRS = [\nos.path.join(BASE_DIR, 'static'),\n]",
+        "detail": "rpl_project_Fazafil.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.urls",
+        "description": "rpl_project_Fazafil.urls",
+        "peekOfCode": "urlpatterns = [\npath('admin/', admin.site.urls),\npath('mahasiswa/', include('mahasiswa.urls')), # Tambahkan baris ini\n]",
+        "detail": "rpl_project_Fazafil.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "rpl_project_Fazafil.wsgi",
+        "description": "rpl_project_Fazafil.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "rpl_project_Fazafil.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'rpl_project_Fazafil.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]
